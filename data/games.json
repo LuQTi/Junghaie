@@ -1,73 +1,7 @@
 {
-  "generatedAt": "2026-11-28T11:42:48.927Z",
+  "generatedAt": "2026-11-29T11:54:19.665Z",
   "source": "https://www.junghaie.de/",
   "games": [
-    {
-      "date": "28.11.2026",
-      "time": "16:00",
-      "datetime": "2026-11-28T16:00:00.000Z",
-      "home": "Eisbären Juniors Berlin",
-      "away": "Kölner Junghaie",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U17",
-      "location": "away"
-    },
-    {
-      "date": "28.11.2026",
-      "time": "16:30",
-      "datetime": "2026-11-28T16:30:00.000Z",
-      "home": "EV Landshut",
-      "away": "Kölner Junghaie",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U20",
-      "location": "away"
-    },
-    {
-      "date": "28.11.2026",
-      "time": "19:15",
-      "datetime": "2026-11-28T19:15:00.000Z",
-      "home": "KEC \"Die Haie\" 1b",
-      "away": "Ratinger Ice Aliens",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "Frauen 2",
-      "location": "home"
-    },
-    {
-      "date": "29.11.2026",
-      "time": "10:00",
-      "datetime": "2026-11-29T10:00:00.000Z",
-      "home": "EV Landshut",
-      "away": "Kölner Junghaie",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U20",
-      "location": "away"
-    },
-    {
-      "date": "29.11.2026",
-      "time": "10:00",
-      "datetime": "2026-11-29T10:00:00.000Z",
-      "home": "Eisbären Juniors Berlin",
-      "away": "Kölner Junghaie",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U17",
-      "location": "away"
-    },
-    {
-      "date": "29.11.2026",
-      "time": "12:00",
-      "datetime": "2026-11-29T12:00:00.000Z",
-      "home": "Kölner Junghaie",
-      "away": "Krefelder EV",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U13 A",
-      "location": "home"
-    },
     {
       "date": "29.11.2026",
       "time": "16:30",
