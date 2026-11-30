@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-11-29T11:54:19.665Z",
+  "generatedAt": "2026-11-30T13:32:43.304Z",
   "source": "https://www.junghaie.de/",
   "results": [
+    {
+      "date": "29.11.2026",
+      "time": "17:30",
+      "datetime": "2026-11-29T17:30:00.000Z",
+      "home": "Kölner Junghaie 1b",
+      "away": "Krefelder EV 1b",
+      "homeScore": 14,
+      "awayScore": 2,
+      "team": "U13 B",
+      "location": "home"
+    },
+    {
+      "date": "29.11.2026",
+      "time": "16:30",
+      "datetime": "2026-11-29T16:30:00.000Z",
+      "home": "Herner EV",
+      "away": "Kölner Junghaie 1b",
+      "homeScore": 6,
+      "awayScore": 0,
+      "team": "U15 B",
+      "location": "away"
+    },
+    {
+      "date": "29.11.2026",
+      "time": "12:00",
+      "datetime": "2026-11-29T12:00:00.000Z",
+      "home": "Kölner Junghaie",
+      "away": "Krefelder EV",
+      "homeScore": 3,
+      "awayScore": 8,
+      "team": "U13 A",
+      "location": "home"
+    },
     {
       "date": "29.11.2026",
       "time": "10:00",

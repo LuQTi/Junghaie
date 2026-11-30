@@ -1,40 +1,7 @@
 {
-  "generatedAt": "2026-11-29T11:54:19.665Z",
+  "generatedAt": "2026-11-30T13:32:43.304Z",
   "source": "https://www.junghaie.de/",
   "games": [
-    {
-      "date": "29.11.2026",
-      "time": "16:30",
-      "datetime": "2026-11-29T16:30:00.000Z",
-      "home": "Herner EV",
-      "away": "Kölner Junghaie 1b",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U15 B",
-      "location": "away"
-    },
-    {
-      "date": "29.11.2026",
-      "time": "17:30",
-      "datetime": "2026-11-29T17:30:00.000Z",
-      "home": "Kölner Junghaie 1b",
-      "away": "Krefelder EV 1b",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U13 B",
-      "location": "home"
-    },
-    {
-      "date": "29.11.2026",
-      "time": "17:30",
-      "datetime": "2026-11-29T17:30:00.000Z",
-      "home": "EJ Kassel Huskies Ladies",
-      "away": "KEC \"Die Haie\" 1b",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "Frauen 2",
-      "location": "away"
-    },
     {
       "date": "05.12.2026",
       "time": "17:00",
