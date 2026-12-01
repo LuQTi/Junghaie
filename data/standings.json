@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:32:43.304Z",
+  "generatedAt": "2026-12-01T20:58:55.245Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
@@ -365,17 +365,17 @@
     {
       "rank": 5,
       "team": "U15 B",
-      "teamName": "EHC Troisdorf",
-      "games": 11,
-      "goalDifference": "-49",
-      "points": 10
+      "teamName": "Krefelder EV 1b",
+      "games": 6,
+      "goalDifference": "-11",
+      "points": 7
     },
     {
       "rank": 6,
       "team": "U15 B",
-      "teamName": "Krefelder EV 1b",
-      "games": 6,
-      "goalDifference": "-11",
+      "teamName": "EHC Troisdorf",
+      "games": 10,
+      "goalDifference": "-53",
       "points": 7
     },
     {
@@ -390,8 +390,8 @@
       "rank": 8,
       "team": "U15 B",
       "teamName": "Iserlohner EC 1b",
-      "games": 7,
-      "goalDifference": "-43",
+      "games": 6,
+      "goalDifference": "-39",
       "points": 4
     },
     {
