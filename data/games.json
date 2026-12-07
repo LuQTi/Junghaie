@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-06T11:50:41.646Z",
+  "generatedAt": "2026-12-07T13:16:02.402Z",
   "source": "https://www.junghaie.de/",
   "games": [
-    {
-      "date": "06.12.2026",
-      "time": "14:45",
-      "datetime": "2026-12-06T14:45:00.000Z",
-      "home": "Kölner Junghaie",
-      "away": "Jungadler Mannheim",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U20",
-      "location": "home"
-    },
-    {
-      "date": "06.12.2026",
-      "time": "18:30",
-      "datetime": "2026-12-06T18:30:00.000Z",
-      "home": "ESC Darmstadt",
-      "away": "KEC \"Die Haie\" 1b",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "Frauen 2",
-      "location": "away"
-    },
     {
       "date": "12.12.2026",
       "time": "12:15",

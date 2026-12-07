@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-06T11:50:41.646Z",
+  "generatedAt": "2026-12-07T13:16:02.402Z",
   "source": "https://www.junghaie.de/",
   "results": [
+    {
+      "date": "06.12.2026",
+      "time": "14:45",
+      "datetime": "2026-12-06T14:45:00.000Z",
+      "home": "Kölner Junghaie",
+      "away": "Jungadler Mannheim",
+      "homeScore": 4,
+      "awayScore": 3,
+      "team": "U20",
+      "location": "home"
+    },
+    {
+      "date": "06.12.2026",
+      "time": "12:00",
+      "datetime": "2026-12-06T12:00:00.000Z",
+      "home": "Kölner Junghaie",
+      "away": "Augsburger EV",
+      "homeScore": 4,
+      "awayScore": 2,
+      "team": "U17",
+      "location": "home"
+    },
     {
       "date": "05.12.2026",
       "time": "19:45",
