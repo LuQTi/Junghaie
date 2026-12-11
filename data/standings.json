@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:05:11.628Z",
+  "generatedAt": "2026-12-11T19:28:15.450Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
@@ -341,26 +341,26 @@
     {
       "rank": 2,
       "team": "U15 B",
+      "teamName": "EV Duisburg",
+      "games": 11,
+      "goalDifference": "-1",
+      "points": 23
+    },
+    {
+      "rank": 3,
+      "team": "U15 B",
       "teamName": "EJ Kassel",
       "games": 13,
       "goalDifference": "-12",
       "points": 23
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "U15 B",
       "teamName": "Düsseldorfer EG 1b",
       "games": 9,
       "goalDifference": "+68",
       "points": 21
-    },
-    {
-      "rank": 4,
-      "team": "U15 B",
-      "teamName": "EV Duisburg",
-      "games": 10,
-      "goalDifference": "-3",
-      "points": 20
     },
     {
       "rank": 5,
@@ -390,8 +390,8 @@
       "rank": 8,
       "team": "U15 B",
       "teamName": "Iserlohner EC 1b",
-      "games": 8,
-      "goalDifference": "-45",
+      "games": 9,
+      "goalDifference": "-47",
       "points": 4
     },
     {
