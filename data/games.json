@@ -1,40 +1,7 @@
 {
-  "generatedAt": "2026-12-11T19:28:15.450Z",
+  "generatedAt": "2026-12-12T18:05:03.986Z",
   "source": "https://www.junghaie.de/",
   "games": [
-    {
-      "date": "12.12.2026",
-      "time": "12:15",
-      "datetime": "2026-12-12T12:15:00.000Z",
-      "home": "Iserlohner EC",
-      "away": "Kölner Junghaie",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U13 A",
-      "location": "away"
-    },
-    {
-      "date": "12.12.2026",
-      "time": "16:00",
-      "datetime": "2026-12-12T16:00:00.000Z",
-      "home": "Eisbären Juniors Berlin",
-      "away": "Kölner Junghaie",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U20",
-      "location": "away"
-    },
-    {
-      "date": "12.12.2026",
-      "time": "16:30",
-      "datetime": "2026-12-12T16:30:00.000Z",
-      "home": "Kölner Junghaie",
-      "away": "ESV Kaufbeuren",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U17",
-      "location": "home"
-    },
     {
       "date": "12.12.2026",
       "time": "19:15",
@@ -89,17 +56,6 @@
       "awayScore": null,
       "team": "U15 B",
       "location": "home"
-    },
-    {
-      "date": "19.12.2026",
-      "time": "10:15",
-      "datetime": "2026-12-19T10:15:00.000Z",
-      "home": "DSC Krefeld",
-      "away": "KEC \"Die Haie\" 1c",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "Frauen 3",
-      "location": "away"
     },
     {
       "date": "19.12.2026",
@@ -804,6 +760,17 @@
       "awayScore": null,
       "team": "U13 B",
       "location": "home"
+    },
+    {
+      "date": "06.03.2027",
+      "time": "10:15",
+      "datetime": "2027-03-06T10:15:00.000Z",
+      "home": "DSC Krefeld",
+      "away": "KEC \"Die Haie\" 1c",
+      "homeScore": null,
+      "awayScore": null,
+      "team": "Frauen 3",
+      "location": "away"
     },
     {
       "date": "06.03.2027",

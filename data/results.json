@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-11T19:28:15.450Z",
+  "generatedAt": "2026-12-12T18:05:03.986Z",
   "source": "https://www.junghaie.de/",
   "results": [
+    {
+      "date": "12.12.2026",
+      "time": "16:00",
+      "datetime": "2026-12-12T16:00:00.000Z",
+      "home": "Eisbären Juniors Berlin",
+      "away": "Kölner Junghaie",
+      "homeScore": 6,
+      "awayScore": 2,
+      "team": "U20",
+      "location": "away"
+    },
+    {
+      "date": "12.12.2026",
+      "time": "12:15",
+      "datetime": "2026-12-12T12:15:00.000Z",
+      "home": "Iserlohner EC",
+      "away": "Kölner Junghaie",
+      "homeScore": 0,
+      "awayScore": 25,
+      "team": "U13 A",
+      "location": "away"
+    },
     {
       "date": "06.12.2026",
       "time": "14:45",

@@ -1,9 +1,17 @@
 {
-  "generatedAt": "2026-12-11T19:28:15.450Z",
+  "generatedAt": "2026-12-12T18:05:03.986Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
       "rank": 1,
+      "team": "Frauen 1",
+      "teamName": "Düsseldorfer EG",
+      "games": 4,
+      "goalDifference": "+14",
+      "points": 12
+    },
+    {
+      "rank": 2,
       "team": "Frauen 1",
       "teamName": "Dinslakener Kobras",
       "games": 6,
@@ -11,7 +19,7 @@
       "points": 12
     },
     {
-      "rank": 2,
+      "rank": 3,
       "team": "Frauen 1",
       "teamName": "KEC \"Die Haie\"",
       "games": 5,
@@ -19,19 +27,11 @@
       "points": 12
     },
     {
-      "rank": 3,
-      "team": "Frauen 1",
-      "teamName": "Düsseldorfer EG",
-      "games": 3,
-      "goalDifference": "+12",
-      "points": 9
-    },
-    {
       "rank": 4,
       "team": "Frauen 1",
       "teamName": "EC Hannover Indians",
-      "games": 4,
-      "goalDifference": "+3",
+      "games": 5,
+      "goalDifference": "+1",
       "points": 8
     },
     {
@@ -54,16 +54,16 @@
       "rank": 7,
       "team": "Frauen 1",
       "teamName": "EC Bergisch Land",
-      "games": 5,
-      "goalDifference": "-10",
-      "points": 2
+      "games": 6,
+      "goalDifference": "-9",
+      "points": 5
     },
     {
       "rank": 8,
       "team": "Frauen 1",
       "teamName": "Sharks Woman Mechelen",
-      "games": 5,
-      "goalDifference": "-15",
+      "games": 6,
+      "goalDifference": "-16",
       "points": 2
     },
     {
@@ -157,18 +157,18 @@
     {
       "rank": 4,
       "team": "Frauen 3",
-      "teamName": "EHC Gelsenkirchen",
-      "games": 5,
-      "goalDifference": "+13",
-      "points": 7
+      "teamName": "DSC Krefeld",
+      "games": 6,
+      "goalDifference": "-10",
+      "points": 9
     },
     {
       "rank": 5,
       "team": "Frauen 3",
-      "teamName": "DSC Krefeld",
+      "teamName": "EHC Gelsenkirchen",
       "games": 5,
-      "goalDifference": "-16",
-      "points": 6
+      "goalDifference": "+13",
+      "points": 7
     },
     {
       "rank": 6,
@@ -182,40 +182,40 @@
       "rank": 7,
       "team": "Frauen 3",
       "teamName": "ESV Bergisch Gladbach 1b",
-      "games": 4,
-      "goalDifference": "-23",
+      "games": 5,
+      "goalDifference": "-29",
       "points": 0
     },
     {
       "rank": 1,
       "team": "U13 A",
       "teamName": "Kölner Junghaie",
-      "games": 10,
-      "goalDifference": "+58",
-      "points": 27
+      "games": 11,
+      "goalDifference": "+83",
+      "points": 30
     },
     {
       "rank": 2,
       "team": "U13 A",
       "teamName": "Krefelder EV",
-      "games": 13,
-      "goalDifference": "-7",
-      "points": 22
+      "games": 14,
+      "goalDifference": "-5",
+      "points": 25
     },
     {
       "rank": 3,
       "team": "U13 A",
       "teamName": "Düsseldorfer EG",
-      "games": 10,
-      "goalDifference": "-33",
+      "games": 11,
+      "goalDifference": "-35",
       "points": 8
     },
     {
       "rank": 4,
       "team": "U13 A",
       "teamName": "Iserlohner EC",
-      "games": 7,
-      "goalDifference": "-18",
+      "games": 8,
+      "goalDifference": "-43",
       "points": 3
     },
     {
@@ -230,9 +230,9 @@
       "rank": 2,
       "team": "U13 B",
       "teamName": "EJ Kassel",
-      "games": 10,
-      "goalDifference": "+3",
-      "points": 21
+      "games": 11,
+      "goalDifference": "+13",
+      "points": 24
     },
     {
       "rank": 3,
@@ -254,9 +254,9 @@
       "rank": 5,
       "team": "U13 B",
       "teamName": "Herforder EV",
-      "games": 11,
-      "goalDifference": "-45",
-      "points": 11
+      "games": 12,
+      "goalDifference": "-40",
+      "points": 14
     },
     {
       "rank": 6,
@@ -278,8 +278,8 @@
       "rank": 8,
       "team": "U13 B",
       "teamName": "Iserlohner EC 1b",
-      "games": 6,
-      "goalDifference": "-6",
+      "games": 7,
+      "goalDifference": "-16",
       "points": 7
     },
     {
@@ -294,8 +294,8 @@
       "rank": 10,
       "team": "U13 B",
       "teamName": "EHC Troisdorf",
-      "games": 6,
-      "goalDifference": "-25",
+      "games": 7,
+      "goalDifference": "-30",
       "points": 3
     },
     {
@@ -413,18 +413,18 @@
     {
       "rank": 3,
       "team": "U17",
-      "teamName": "EV Landshut",
+      "teamName": "Eisbären Juniors Berlin",
       "games": 10,
-      "goalDifference": "+18",
-      "points": 21
+      "goalDifference": "+14",
+      "points": 22
     },
     {
       "rank": 4,
       "team": "U17",
-      "teamName": "Eisbären Juniors Berlin",
-      "games": 9,
-      "goalDifference": "+13",
-      "points": 20
+      "teamName": "EV Landshut",
+      "games": 11,
+      "goalDifference": "+16",
+      "points": 21
     },
     {
       "rank": 5,
@@ -470,33 +470,33 @@
       "rank": 10,
       "team": "U17",
       "teamName": "Jung-Eisbären Regensburg",
-      "games": 8,
-      "goalDifference": "-17",
-      "points": 9
+      "games": 9,
+      "goalDifference": "-16",
+      "points": 12
     },
     {
       "rank": 11,
       "team": "U17",
       "teamName": "Krefelder EV",
-      "games": 7,
-      "goalDifference": "-7",
-      "points": 7
+      "games": 8,
+      "goalDifference": "-8",
+      "points": 8
     },
     {
       "rank": 12,
       "team": "U17",
       "teamName": "ERC Ingolstadt",
-      "games": 12,
-      "goalDifference": "-15",
+      "games": 13,
+      "goalDifference": "-16",
       "points": 6
     },
     {
       "rank": 13,
       "team": "U17",
       "teamName": "Augsburger EV",
-      "games": 7,
-      "goalDifference": "-19",
-      "points": 2
+      "games": 8,
+      "goalDifference": "-17",
+      "points": 5
     },
     {
       "rank": 14,
@@ -510,8 +510,8 @@
       "rank": 1,
       "team": "U20",
       "teamName": "Kölner Junghaie",
-      "games": 12,
-      "goalDifference": "+28",
+      "games": 13,
+      "goalDifference": "+24",
       "points": 27
     },
     {
@@ -534,9 +534,9 @@
       "rank": 4,
       "team": "U20",
       "teamName": "Eisbären Juniors Berlin",
-      "games": 10,
-      "goalDifference": "+16",
-      "points": 17
+      "games": 11,
+      "goalDifference": "+20",
+      "points": 20
     },
     {
       "rank": 5,
