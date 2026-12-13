@@ -1,62 +1,7 @@
 {
-  "generatedAt": "2026-12-12T18:05:03.986Z",
+  "generatedAt": "2026-12-13T17:34:00.787Z",
   "source": "https://www.junghaie.de/",
   "games": [
-    {
-      "date": "12.12.2026",
-      "time": "19:15",
-      "datetime": "2026-12-12T19:15:00.000Z",
-      "home": "KEC \"Die Haie\" 1b",
-      "away": "Eisadler Dortmund",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "Frauen 2",
-      "location": "home"
-    },
-    {
-      "date": "13.12.2026",
-      "time": "10:00",
-      "datetime": "2026-12-13T10:00:00.000Z",
-      "home": "Eisbären Juniors Berlin",
-      "away": "Kölner Junghaie",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U20",
-      "location": "away"
-    },
-    {
-      "date": "13.12.2026",
-      "time": "12:00",
-      "datetime": "2026-12-13T12:00:00.000Z",
-      "home": "Kölner Junghaie",
-      "away": "ESV Kaufbeuren",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U17",
-      "location": "home"
-    },
-    {
-      "date": "13.12.2026",
-      "time": "15:00",
-      "datetime": "2026-12-13T15:00:00.000Z",
-      "home": "FASS Berlin",
-      "away": "KEC \"Die Haie\"",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "Frauen 1",
-      "location": "away"
-    },
-    {
-      "date": "13.12.2026",
-      "time": "17:30",
-      "datetime": "2026-12-13T17:30:00.000Z",
-      "home": "Kölner Junghaie 1b",
-      "away": "EJ Kassel",
-      "homeScore": null,
-      "awayScore": null,
-      "team": "U15 B",
-      "location": "home"
-    },
     {
       "date": "19.12.2026",
       "time": "16:30",

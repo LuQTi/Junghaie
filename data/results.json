@@ -1,7 +1,51 @@
 {
-  "generatedAt": "2026-12-12T18:05:03.986Z",
+  "generatedAt": "2026-12-13T17:34:00.787Z",
   "source": "https://www.junghaie.de/",
   "results": [
+    {
+      "date": "13.12.2026",
+      "time": "15:00",
+      "datetime": "2026-12-13T15:00:00.000Z",
+      "home": "FASS Berlin",
+      "away": "KEC \"Die Haie\"",
+      "homeScore": 3,
+      "awayScore": 2,
+      "team": "Frauen 1",
+      "location": "away"
+    },
+    {
+      "date": "13.12.2026",
+      "time": "12:00",
+      "datetime": "2026-12-13T12:00:00.000Z",
+      "home": "Kölner Junghaie",
+      "away": "ESV Kaufbeuren",
+      "homeScore": 12,
+      "awayScore": 2,
+      "team": "U17",
+      "location": "home"
+    },
+    {
+      "date": "13.12.2026",
+      "time": "10:00",
+      "datetime": "2026-12-13T10:00:00.000Z",
+      "home": "Eisbären Juniors Berlin",
+      "away": "Kölner Junghaie",
+      "homeScore": 0,
+      "awayScore": 4,
+      "team": "U20",
+      "location": "away"
+    },
+    {
+      "date": "12.12.2026",
+      "time": "16:30",
+      "datetime": "2026-12-12T16:30:00.000Z",
+      "home": "Kölner Junghaie",
+      "away": "ESV Kaufbeuren",
+      "homeScore": 14,
+      "awayScore": 5,
+      "team": "U17",
+      "location": "home"
+    },
     {
       "date": "12.12.2026",
       "time": "16:00",
