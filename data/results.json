@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-13T17:34:00.787Z",
+  "generatedAt": "2026-12-14T19:04:56.110Z",
   "source": "https://www.junghaie.de/",
   "results": [
+    {
+      "date": "13.12.2026",
+      "time": "17:30",
+      "datetime": "2026-12-13T17:30:00.000Z",
+      "home": "Kölner Junghaie 1b",
+      "away": "EJ Kassel",
+      "homeScore": 9,
+      "awayScore": 2,
+      "team": "U15 B",
+      "location": "home"
+    },
     {
       "date": "13.12.2026",
       "time": "15:00",

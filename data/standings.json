@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:34:00.787Z",
+  "generatedAt": "2026-12-14T19:04:56.110Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
@@ -86,12 +86,20 @@
       "rank": 3,
       "team": "Frauen 2",
       "teamName": "ESV Bergisch Gladbach",
-      "games": 4,
-      "goalDifference": "+0",
+      "games": 5,
+      "goalDifference": "-2",
       "points": 9
     },
     {
       "rank": 4,
+      "team": "Frauen 2",
+      "teamName": "EJ Kassel Huskies Ladies",
+      "games": 6,
+      "goalDifference": "+4",
+      "points": 8
+    },
+    {
+      "rank": 5,
       "team": "Frauen 2",
       "teamName": "ESC Darmstadt",
       "games": 7,
@@ -99,20 +107,12 @@
       "points": 8
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "Frauen 2",
       "teamName": "Tornado Women Luxembourg",
       "games": 6,
       "goalDifference": "-15",
       "points": 6
-    },
-    {
-      "rank": 6,
-      "team": "Frauen 2",
-      "teamName": "EJ Kassel Huskies Ladies",
-      "games": 5,
-      "goalDifference": "+2",
-      "points": 5
     },
     {
       "rank": 7,
@@ -334,17 +334,17 @@
       "rank": 1,
       "team": "U15 B",
       "teamName": "Kölner Junghaie 1b",
-      "games": 10,
-      "goalDifference": "+72",
-      "points": 27
+      "games": 11,
+      "goalDifference": "+79",
+      "points": 30
     },
     {
       "rank": 2,
       "team": "U15 B",
       "teamName": "Düsseldorfer EG 1b",
-      "games": 10,
-      "goalDifference": "+72",
-      "points": 24
+      "games": 11,
+      "goalDifference": "+71",
+      "points": 25
     },
     {
       "rank": 3,
@@ -358,17 +358,17 @@
       "rank": 4,
       "team": "U15 B",
       "teamName": "EJ Kassel",
-      "games": 13,
-      "goalDifference": "-12",
+      "games": 14,
+      "goalDifference": "-19",
       "points": 23
     },
     {
       "rank": 5,
       "team": "U15 B",
       "teamName": "Krefelder EV 1b",
-      "games": 8,
-      "goalDifference": "+0",
-      "points": 13
+      "games": 9,
+      "goalDifference": "+1",
+      "points": 15
     },
     {
       "rank": 6,
@@ -486,9 +486,9 @@
       "rank": 12,
       "team": "U17",
       "teamName": "ERC Ingolstadt",
-      "games": 13,
-      "goalDifference": "-16",
-      "points": 6
+      "games": 14,
+      "goalDifference": "-12",
+      "points": 9
     },
     {
       "rank": 13,
@@ -502,8 +502,8 @@
       "rank": 14,
       "team": "U17",
       "teamName": "EC Bad Tölz",
-      "games": 11,
-      "goalDifference": "-45",
+      "games": 12,
+      "goalDifference": "-49",
       "points": 2
     },
     {
