@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:04:56.110Z",
+  "generatedAt": "2026-12-15T23:01:19.312Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
@@ -78,9 +78,9 @@
       "rank": 2,
       "team": "Frauen 2",
       "teamName": "Ratinger Ice Aliens",
-      "games": 6,
-      "goalDifference": "+21",
-      "points": 12
+      "games": 7,
+      "goalDifference": "+28",
+      "points": 15
     },
     {
       "rank": 3,
@@ -126,8 +126,8 @@
       "rank": 8,
       "team": "Frauen 2",
       "teamName": "DEC Düsseldorfer Devils",
-      "games": 4,
-      "goalDifference": "-10",
+      "games": 5,
+      "goalDifference": "-17",
       "points": 3
     },
     {
@@ -486,17 +486,17 @@
       "rank": 12,
       "team": "U17",
       "teamName": "ERC Ingolstadt",
-      "games": 14,
-      "goalDifference": "-12",
+      "games": 15,
+      "goalDifference": "-15",
       "points": 9
     },
     {
       "rank": 13,
       "team": "U17",
       "teamName": "Augsburger EV",
-      "games": 8,
-      "goalDifference": "-17",
-      "points": 5
+      "games": 9,
+      "goalDifference": "-14",
+      "points": 8
     },
     {
       "rank": 14,
