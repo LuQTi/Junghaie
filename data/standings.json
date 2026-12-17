@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:19:30.582Z",
+  "generatedAt": "2026-12-17T09:45:38.051Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
@@ -414,8 +414,8 @@
       "rank": 3,
       "team": "U17",
       "teamName": "Eisbären Juniors Berlin",
-      "games": 11,
-      "goalDifference": "+12",
+      "games": 12,
+      "goalDifference": "+11",
       "points": 22
     },
     {
@@ -429,13 +429,21 @@
     {
       "rank": 5,
       "team": "U17",
+      "teamName": "ESC Dresden",
+      "games": 10,
+      "goalDifference": "-1",
+      "points": 16
+    },
+    {
+      "rank": 6,
+      "team": "U17",
       "teamName": "Starbulls Rosenheim",
       "games": 10,
       "goalDifference": "+4",
       "points": 15
     },
     {
-      "rank": 6,
+      "rank": 7,
       "team": "U17",
       "teamName": "Düsseldorfer EG",
       "games": 9,
@@ -443,20 +451,12 @@
       "points": 15
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": "U17",
       "teamName": "Iserlohner EC",
       "games": 7,
       "goalDifference": "+12",
       "points": 14
-    },
-    {
-      "rank": 8,
-      "team": "U17",
-      "teamName": "ESC Dresden",
-      "games": 9,
-      "goalDifference": "-2",
-      "points": 13
     },
     {
       "rank": 9,
@@ -534,8 +534,8 @@
       "rank": 4,
       "team": "U20",
       "teamName": "Eisbären Juniors Berlin",
-      "games": 12,
-      "goalDifference": "+16",
+      "games": 13,
+      "goalDifference": "+15",
       "points": 20
     },
     {
@@ -550,9 +550,9 @@
       "rank": 6,
       "team": "U20",
       "teamName": "ESC Dresden",
-      "games": 12,
-      "goalDifference": "-10",
-      "points": 12
+      "games": 13,
+      "goalDifference": "-9",
+      "points": 15
     },
     {
       "rank": 7,
