@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:32:05.114Z",
+  "generatedAt": "2026-12-19T09:09:57.676Z",
   "source": "https://www.junghaie.de/",
   "games": [
     {
@@ -190,9 +190,9 @@
       "location": "away"
     },
     {
-      "date": "12.01.2027",
-      "time": "18:15",
-      "datetime": "2027-01-12T18:15:00.000Z",
+      "date": "13.01.2027",
+      "time": "18:00",
+      "datetime": "2027-01-13T18:00:00.000Z",
       "home": "Jungadler Mannheim",
       "away": "Kölner Junghaie",
       "homeScore": null,

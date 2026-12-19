@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:32:05.114Z",
+  "generatedAt": "2026-12-19T09:09:57.676Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
@@ -262,9 +262,9 @@
       "rank": 6,
       "team": "U13 B",
       "teamName": "Krefelder EV 1b",
-      "games": 8,
-      "goalDifference": "-13",
-      "points": 10
+      "games": 9,
+      "goalDifference": "-6",
+      "points": 13
     },
     {
       "rank": 7,
@@ -294,8 +294,8 @@
       "rank": 10,
       "team": "U13 B",
       "teamName": "EHC Troisdorf",
-      "games": 7,
-      "goalDifference": "-30",
+      "games": 8,
+      "goalDifference": "-37",
       "points": 3
     },
     {
