@@ -1,9 +1,17 @@
 {
-  "generatedAt": "2026-12-19T09:09:57.676Z",
+  "generatedAt": "2026-12-20T09:19:40.956Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
       "rank": 1,
+      "team": "Frauen 1",
+      "teamName": "KEC \"Die Haie\"",
+      "games": 7,
+      "goalDifference": "+6",
+      "points": 15
+    },
+    {
+      "rank": 2,
       "team": "Frauen 1",
       "teamName": "Düsseldorfer EG",
       "games": 4,
@@ -11,19 +19,11 @@
       "points": 12
     },
     {
-      "rank": 2,
-      "team": "Frauen 1",
-      "teamName": "Dinslakener Kobras",
-      "games": 6,
-      "goalDifference": "+8",
-      "points": 12
-    },
-    {
       "rank": 3,
       "team": "Frauen 1",
-      "teamName": "KEC \"Die Haie\"",
-      "games": 6,
-      "goalDifference": "+5",
+      "teamName": "Dinslakener Kobras",
+      "games": 7,
+      "goalDifference": "+7",
       "points": 12
     },
     {
@@ -37,18 +37,18 @@
     {
       "rank": 5,
       "team": "Frauen 1",
-      "teamName": "EC Hannover Indians",
-      "games": 5,
-      "goalDifference": "+1",
-      "points": 8
+      "teamName": "Soester EG",
+      "games": 6,
+      "goalDifference": "+12",
+      "points": 9
     },
     {
       "rank": 6,
       "team": "Frauen 1",
-      "teamName": "Soester EG",
+      "teamName": "EC Hannover Indians",
       "games": 5,
-      "goalDifference": "+7",
-      "points": 6
+      "goalDifference": "+1",
+      "points": 8
     },
     {
       "rank": 7,
@@ -62,8 +62,8 @@
       "rank": 8,
       "team": "Frauen 1",
       "teamName": "Sharks Woman Mechelen",
-      "games": 6,
-      "goalDifference": "-16",
+      "games": 7,
+      "goalDifference": "-21",
       "points": 2
     },
     {
@@ -78,8 +78,8 @@
       "rank": 2,
       "team": "Frauen 2",
       "teamName": "Ratinger Ice Aliens",
-      "games": 7,
-      "goalDifference": "+28",
+      "games": 8,
+      "goalDifference": "+27",
       "points": 15
     },
     {
@@ -101,34 +101,34 @@
     {
       "rank": 5,
       "team": "Frauen 2",
+      "teamName": "Eisadler Dortmund",
+      "games": 7,
+      "goalDifference": "-11",
+      "points": 8
+    },
+    {
+      "rank": 6,
+      "team": "Frauen 2",
       "teamName": "ESC Darmstadt",
       "games": 7,
       "goalDifference": "-14",
       "points": 8
     },
     {
-      "rank": 6,
+      "rank": 7,
       "team": "Frauen 2",
-      "teamName": "Tornado Women Luxembourg",
+      "teamName": "DEC Düsseldorfer Devils",
       "games": 6,
       "goalDifference": "-15",
       "points": 6
     },
     {
-      "rank": 7,
-      "team": "Frauen 2",
-      "teamName": "Eisadler Dortmund",
-      "games": 6,
-      "goalDifference": "-12",
-      "points": 5
-    },
-    {
       "rank": 8,
       "team": "Frauen 2",
-      "teamName": "DEC Düsseldorfer Devils",
-      "games": 5,
+      "teamName": "Tornado Women Luxembourg",
+      "games": 7,
       "goalDifference": "-17",
-      "points": 3
+      "points": 6
     },
     {
       "rank": 1,
@@ -221,17 +221,17 @@
     {
       "rank": 1,
       "team": "U13 B",
-      "teamName": "Kölner Junghaie 1b",
-      "games": 8,
-      "goalDifference": "+97",
-      "points": 24
+      "teamName": "EJ Kassel",
+      "games": 12,
+      "goalDifference": "+15",
+      "points": 27
     },
     {
       "rank": 2,
       "team": "U13 B",
-      "teamName": "EJ Kassel",
-      "games": 11,
-      "goalDifference": "+13",
+      "teamName": "Kölner Junghaie 1b",
+      "games": 8,
+      "goalDifference": "+97",
       "points": 24
     },
     {
@@ -246,8 +246,8 @@
       "rank": 4,
       "team": "U13 B",
       "teamName": "Herner EV",
-      "games": 10,
-      "goalDifference": "+2",
+      "games": 11,
+      "goalDifference": "+0",
       "points": 17
     },
     {
@@ -398,88 +398,88 @@
       "rank": 1,
       "team": "U17",
       "teamName": "Kölner Junghaie",
-      "games": 11,
-      "goalDifference": "+48",
-      "points": 30
+      "games": 12,
+      "goalDifference": "+59",
+      "points": 33
     },
     {
       "rank": 2,
       "team": "U17",
       "teamName": "Jungadler Mannheim",
-      "games": 10,
-      "goalDifference": "+37",
-      "points": 29
+      "games": 11,
+      "goalDifference": "+42",
+      "points": 32
     },
     {
       "rank": 3,
       "team": "U17",
       "teamName": "Eisbären Juniors Berlin",
-      "games": 12,
-      "goalDifference": "+11",
-      "points": 22
+      "games": 13,
+      "goalDifference": "+14",
+      "points": 25
     },
     {
       "rank": 4,
       "team": "U17",
       "teamName": "EV Landshut",
-      "games": 11,
-      "goalDifference": "+16",
+      "games": 12,
+      "goalDifference": "+9",
       "points": 21
     },
     {
       "rank": 5,
       "team": "U17",
-      "teamName": "ESC Dresden",
-      "games": 10,
-      "goalDifference": "-1",
-      "points": 16
+      "teamName": "Starbulls Rosenheim",
+      "games": 11,
+      "goalDifference": "+11",
+      "points": 18
     },
     {
       "rank": 6,
       "team": "U17",
-      "teamName": "Starbulls Rosenheim",
+      "teamName": "Düsseldorfer EG",
       "games": 10,
-      "goalDifference": "+4",
-      "points": 15
+      "goalDifference": "-1",
+      "points": 18
     },
     {
       "rank": 7,
       "team": "U17",
-      "teamName": "Düsseldorfer EG",
-      "games": 9,
-      "goalDifference": "-3",
-      "points": 15
+      "teamName": "ESC Dresden",
+      "games": 11,
+      "goalDifference": "-2",
+      "points": 17
     },
     {
       "rank": 8,
       "team": "U17",
       "teamName": "Iserlohner EC",
-      "games": 7,
-      "goalDifference": "+12",
+      "games": 8,
+      "goalDifference": "+9",
       "points": 14
     },
     {
       "rank": 9,
       "team": "U17",
       "teamName": "Jung-Eisbären Regensburg",
-      "games": 9,
-      "goalDifference": "-16",
+      "games": 10,
+      "goalDifference": "-27",
       "points": 12
     },
     {
       "rank": 10,
       "team": "U17",
       "teamName": "ESV Kaufbeuren",
-      "games": 10,
-      "goalDifference": "-24",
+      "games": 11,
+      "goalDifference": "-29",
       "points": 12
     },
     {
       "rank": 11,
       "team": "U17",
       "teamName": "Krefelder EV",
-      "games": 9,
-      "goalDifference": "-6",
+      "games": 10,
+      "goalDifference": "-8",
       "points": 11
     },
     {
@@ -502,72 +502,72 @@
       "rank": 14,
       "team": "U17",
       "teamName": "EC Bad Tölz",
-      "games": 12,
-      "goalDifference": "-49",
-      "points": 2
+      "games": 13,
+      "goalDifference": "-48",
+      "points": 4
     },
     {
       "rank": 1,
       "team": "U20",
       "teamName": "ERC Ingolstadt",
-      "games": 14,
-      "goalDifference": "+11",
-      "points": 31
+      "games": 15,
+      "goalDifference": "+14",
+      "points": 34
     },
     {
       "rank": 2,
       "team": "U20",
       "teamName": "Jungadler Mannheim",
-      "games": 12,
-      "goalDifference": "+31",
-      "points": 30
+      "games": 13,
+      "goalDifference": "+35",
+      "points": 33
     },
     {
       "rank": 3,
       "team": "U20",
       "teamName": "Kölner Junghaie",
-      "games": 14,
-      "goalDifference": "+28",
-      "points": 30
+      "games": 15,
+      "goalDifference": "+31",
+      "points": 33
     },
     {
       "rank": 4,
       "team": "U20",
       "teamName": "Eisbären Juniors Berlin",
-      "games": 13,
-      "goalDifference": "+15",
+      "games": 14,
+      "goalDifference": "+13",
       "points": 20
     },
     {
       "rank": 5,
       "team": "U20",
       "teamName": "Krefelder EV 81",
-      "games": 14,
-      "goalDifference": "-4",
+      "games": 15,
+      "goalDifference": "-7",
       "points": 20
     },
     {
       "rank": 6,
       "team": "U20",
       "teamName": "ESC Dresden",
-      "games": 13,
-      "goalDifference": "-9",
-      "points": 15
+      "games": 14,
+      "goalDifference": "-7",
+      "points": 18
     },
     {
       "rank": 7,
       "team": "U20",
       "teamName": "EV Landshut",
-      "games": 14,
-      "goalDifference": "-30",
+      "games": 15,
+      "goalDifference": "-33",
       "points": 12
     },
     {
       "rank": 8,
       "team": "U20",
       "teamName": "Iserlohner EC",
-      "games": 12,
-      "goalDifference": "-42",
+      "games": 13,
+      "goalDifference": "-46",
       "points": 1
     }
   ]

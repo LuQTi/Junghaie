@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-19T09:09:57.676Z",
+  "generatedAt": "2026-12-20T09:19:40.956Z",
   "source": "https://www.junghaie.de/",
   "results": [
+    {
+      "date": "19.12.2026",
+      "time": "19:15",
+      "datetime": "2026-12-19T19:15:00.000Z",
+      "home": "KEC \"Die Haie\"",
+      "away": "Dinslakener Kobras",
+      "homeScore": 3,
+      "awayScore": 2,
+      "team": "Frauen 1",
+      "location": "home"
+    },
+    {
+      "date": "19.12.2026",
+      "time": "17:00",
+      "datetime": "2026-12-19T17:00:00.000Z",
+      "home": "Krefelder EV 81",
+      "away": "Kölner Junghaie",
+      "homeScore": 1,
+      "awayScore": 4,
+      "team": "U20",
+      "location": "away"
+    },
+    {
+      "date": "19.12.2026",
+      "time": "16:30",
+      "datetime": "2026-12-19T16:30:00.000Z",
+      "home": "Kölner Junghaie",
+      "away": "Jung-Eisbären Regensburg",
+      "homeScore": 12,
+      "awayScore": 1,
+      "team": "U17",
+      "location": "home"
+    },
     {
       "date": "13.12.2026",
       "time": "17:30",
