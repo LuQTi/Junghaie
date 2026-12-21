@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-20T09:19:40.956Z",
+  "generatedAt": "2026-12-21T10:30:01.725Z",
   "source": "https://www.junghaie.de/",
   "results": [
+    {
+      "date": "20.12.2026",
+      "time": "17:30",
+      "datetime": "2026-12-20T17:30:00.000Z",
+      "home": "Kölner Junghaie 1b",
+      "away": "Düsseldorfer EG 1b",
+      "homeScore": 12,
+      "awayScore": 4,
+      "team": "U13 B",
+      "location": "home"
+    },
+    {
+      "date": "20.12.2026",
+      "time": "12:00",
+      "datetime": "2026-12-20T12:00:00.000Z",
+      "home": "Kölner Junghaie",
+      "away": "SO",
+      "homeScore": 3,
+      "awayScore": 4,
+      "team": "U17",
+      "location": "home"
+    },
+    {
+      "date": "20.12.2026",
+      "time": "10:30",
+      "datetime": "2026-12-20T10:30:00.000Z",
+      "home": "Krefelder EV 81",
+      "away": "Kölner Junghaie",
+      "homeScore": 1,
+      "awayScore": 5,
+      "team": "U20",
+      "location": "away"
+    },
     {
       "date": "19.12.2026",
       "time": "19:15",
