@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:30:01.725Z",
+  "generatedAt": "2026-12-22T10:07:55.645Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
@@ -86,16 +86,16 @@
       "rank": 3,
       "team": "Frauen 2",
       "teamName": "ESV Bergisch Gladbach",
-      "games": 5,
-      "goalDifference": "-2",
-      "points": 9
+      "games": 6,
+      "goalDifference": "+2",
+      "points": 12
     },
     {
       "rank": 4,
       "team": "Frauen 2",
       "teamName": "EJ Kassel Huskies Ladies",
-      "games": 6,
-      "goalDifference": "+4",
+      "games": 7,
+      "goalDifference": "+0",
       "points": 8
     },
     {
