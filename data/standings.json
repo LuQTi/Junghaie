@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:56:13.240Z",
+  "generatedAt": "2026-12-24T10:17:10.625Z",
   "source": "https://www.junghaie.de/",
   "standings": [
     {
@@ -141,49 +141,49 @@
     {
       "rank": 2,
       "team": "Frauen 3",
-      "teamName": "KEC \"Die Haie\" 1c",
-      "games": 6,
-      "goalDifference": "+21",
-      "points": 12
-    },
-    {
-      "rank": 3,
-      "team": "Frauen 3",
       "teamName": "ESV Grizzlys Bergkamen",
       "games": 5,
       "goalDifference": "+16",
       "points": 11
     },
     {
+      "rank": 3,
+      "team": "Frauen 3",
+      "teamName": "KEC \"Die Haie\" 1c",
+      "games": 4,
+      "goalDifference": "+12",
+      "points": 6
+    },
+    {
       "rank": 4,
       "team": "Frauen 3",
       "teamName": "DSC Krefeld",
-      "games": 6,
-      "goalDifference": "-10",
-      "points": 9
+      "games": 5,
+      "goalDifference": "-16",
+      "points": 6
     },
     {
       "rank": 5,
       "team": "Frauen 3",
       "teamName": "EHC Gelsenkirchen",
-      "games": 5,
-      "goalDifference": "+13",
-      "points": 7
+      "games": 4,
+      "goalDifference": "+3",
+      "points": 4
     },
     {
       "rank": 6,
       "team": "Frauen 3",
-      "teamName": "Herforder EV",
-      "games": 6,
-      "goalDifference": "-51",
-      "points": 3
+      "teamName": "ESV Bergisch Gladbach 1b",
+      "games": 0,
+      "goalDifference": "+0",
+      "points": 0
     },
     {
       "rank": 7,
       "team": "Frauen 3",
-      "teamName": "ESV Bergisch Gladbach 1b",
+      "teamName": "Herforder EV",
       "games": 5,
-      "goalDifference": "-29",
+      "goalDifference": "-55",
       "points": 0
     },
     {
